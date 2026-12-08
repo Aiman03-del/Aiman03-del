@@ -85,6 +85,50 @@ TOOLS          Git • GitHub • Vercel
 <tr>
 <td width="50%">
 
+### 💼 FreshHire
+
+Fresher-only job board — junior, intern and entry-level remote jobs from six boards, updated every 5 minutes, with filters, saved jobs and email alerts.
+
+**Stack:** `Next.js` `TypeScript` `Supabase`
+
+🔗 [Live](https://freshhirehub.vercel.app/) · [Code](https://github.com/Aiman03-del/freshhire)
+
+</td>
+
+<td width="50%">
+
+### 🎬 CineOrbit
+
+Legal movie, anime and drama discovery — posters, trailers and official platform links, with live TMDB data.
+
+**Stack:** `Next.js` `TypeScript`
+
+🔗 [Live](https://cineorbit1.vercel.app/) · [Code](https://github.com/Aiman03-del/cineorbit)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🦅 Falcon Warriors
+
+eFootball tournament platform — brackets, points tables and player profiles.
+
+**Stack:** `Next.js` `TypeScript` `Supabase`
+
+🔗 [Live](https://falcon-warriors.vercel.app/) · [Code](https://github.com/Aiman03-del/FALCON-WARRIORS)
+
+</td>
+
+<td width="50%">
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
 ### ⚡ AviHire
 
 Hiring platform connecting employers with talent.
