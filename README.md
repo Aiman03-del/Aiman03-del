@@ -1,205 +1,128 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050505,50:111111,100:D4AF37&text=AIMAN%20UDDIN&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=18&descColor=D4AF37&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B1220,55:12233F,100:F96D00&text=AIMAN%20UDDIN%20SIAM&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=REACT%20%26%20NEXT.JS%20WEB%20DEVELOPER%20%C2%B7%20CHATTOGRAM%2C%20BANGLADESH&descSize=16&descColor=FFD9BE&descAlignY=58" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2600&pause=900&color=F96D00&center=true&vCenter=true&width=760&lines=I+build+websites+people+actually+enjoy+using.;Music+streaming.+Job+boards.+Movie+discovery.;Fast%2C+clean%2C+responsive+%E2%80%94+on+every+device.;Turning+ideas+into+live+products." alt="Typing intro" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=17&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=I+design+interfaces+that+feel+alive.;I+build+experiences%2C+not+just+websites.;Frontend+%E2%86%92+Full+Stack+%E2%86%92+Still+learning.;Turning+ideas+into+digital+experiences." />
+<a href="https://aiman-uddin.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-F96D00?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/aiman-uddin-721011204"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.fiverr.com/aimanuddin"><img src="https://img.shields.io/badge/FIVERR-0B1220?style=for-the-badge&logo=fiverr&logoColor=1DBF73" alt="Fiverr" /></a>
+<a href="https://x.com/au_siaam"><img src="https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
 <br/><br/>
 
-<a href="https://aiman-portfolio-v2-8fivxtr7e-aiman-uddins-projects.vercel.app/">
-<img src="https://img.shields.io/badge/ENTER_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=D4AF37&labelColor=000000&color=D4AF37"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Aiman03-del&label=PROFILE+VIEWS&color=F96D00&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/badge/OPEN_TO-FREELANCE_%26_REMOTE_WORK-12233F?style=flat-square" alt="Open to work" />
 
-<a href="https://github.com/Aiman03-del">
-<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=111111&color=333333"/>
-</a>
+</div>
+
+---
+
+## 👋 About me
+
+I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build complete, live products with **React, Next.js and TypeScript** — not just pages, but full experiences with accounts, dashboards, search, and admin panels.
+
+- 🎓 Paid Web Developer Internship at a German-based company (Aug 2025 – Jan 2026)
+- 🚀 I ship real products: a music streaming platform, a fresher job board, a movie discovery site
+- 🎨 I care about design that feels hand-made — clean type, honest layout, smooth motion
+- 🌍 Available for freelance projects and remote roles, worldwide
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,supabase,firebase,mongodb,git,github,vercel&perline=7" alt="Tech stack" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Aiman03-del&label=VISITORS&color=D4AF37&style=for-the-badge" />
+<img src="https://img.shields.io/badge/React-12233F?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-12233F?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-12233F?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-12233F?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/GSAP-12233F?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+<img src="https://img.shields.io/badge/Supabase-12233F?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+<img src="https://img.shields.io/badge/Vercel-12233F?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 
 </div>
 
 ---
 
-<div align="center">
-
-### `01 / THE PERSON`
-
-</div>
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   MD. AIMAN UDDIN SIAM                                       │
-│                                                              │
-│   Full Stack Web Developer                                   │
-│   React • Next.js • TypeScript                               │
-│   Mirsarai, Chattogram, Bangladesh                           │
-│                                                              │
-│   Available for freelance projects and remote roles          │
-│   worldwide.                                                 │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
-I'm a self-driven web developer focused on building **clean, modern and memorable digital experiences**.
-
-My journey started with the fundamentals of the web and gradually moved toward React, Next.js, TypeScript and full-stack development. I care about how the final experience feels — not just that it works.
-
-**Currently:** Web Developer Intern (Aug 2025 – Jan 2026) at a German-based company, building production web applications with React and Next.js.
-
----
-
-<div align="center">
-
-### `02 / THE STACK`
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,mongodb,firebase,supabase,git,github,vercel&perline=9" />
-
-</div>
-
-<br/>
-
-```text
-FRONTEND       React • Next.js • TypeScript • Tailwind CSS
-BACKEND        Node.js • REST API
-DATABASE       MongoDB • Firebase • Supabase
-ANIMATION      GSAP • Framer Motion
-TOOLS          Git • GitHub • Vercel
-```
-
----
-
-<div align="center">
-
-### `03 / SELECTED WORK`
-
-</div>
+## ⭐ Featured projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💼 FreshHire
+### 01 · 🎧 Wavvy — Music Streaming
 
-Fresher-only job board — junior, intern and entry-level remote jobs from six boards, updated every 5 minutes, with filters, saved jobs and email alerts.
+A complete music streaming website: AI song search, user accounts, playlists, synced lyrics, artist profiles, share links and a full admin panel. 120+ songs, fully responsive.
+
+**Stack:** `Next.js` `React` `Tailwind CSS`
+
+🔗 [Live site](https://wavvyplay.vercel.app/) · [Code](https://github.com/Aiman03-del/wavvy)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · 💼 FreshHire — Job Board
+
+Fresher-only job board: junior, intern and entry-level remote jobs from six boards, refreshed every 5 minutes. Filters, saved jobs, email alerts, employer posting and Easy Apply.
 
 **Stack:** `Next.js` `TypeScript` `Supabase`
 
-🔗 [Live](https://freshhirehub.vercel.app/) · [Code](https://github.com/Aiman03-del/freshhire)
-
-</td>
-
-<td width="50%">
-
-### 🎬 CineOrbit
-
-Legal movie, anime and drama discovery — posters, trailers and official platform links, with live TMDB data.
-
-**Stack:** `Next.js` `TypeScript`
-
-🔗 [Live](https://cineorbit1.vercel.app/) · [Code](https://github.com/Aiman03-del/cineorbit)
+🔗 [Live site](https://freshhirehub.vercel.app/) · [Code](https://github.com/Aiman03-del/freshhire)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🦅 Falcon Warriors
+### 03 · 🎬 CineOrbit — Movie Discovery
 
-eFootball tournament platform — brackets, points tables and player profiles.
+Legal movie, anime and drama discovery with live TMDB data — posters, trailers and official platform links. No piracy, just finding what to watch next.
+
+**Stack:** `Next.js` `TypeScript` `TMDB API`
+
+🔗 [Live site](https://cineorbit1.vercel.app/) · [Code](https://github.com/Aiman03-del/cineorbit)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · 🦅 Falcon Warriors — eFootball
+
+eFootball tournament platform with brackets, points tables, player profiles and match management for a gaming community.
 
 **Stack:** `Next.js` `TypeScript` `Supabase`
 
-🔗 [Live](https://falcon-warriors.vercel.app/) · [Code](https://github.com/Aiman03-del/FALCON-WARRIORS)
-
-</td>
-
-<td width="50%">
+🔗 [Live site](https://falcon-warriors.vercel.app/) · [Code](https://github.com/Aiman03-del/FALCON-WARRIORS)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚡ AviHire
+### 05 · 🎚️ Fourier — Audio Enhancer
 
-Hiring platform connecting employers with talent.
-
-**Stack:** `Next.js` `TypeScript`
-
-🔗 [Live](https://avihire.co/)
-
-</td>
-
-<td width="50%">
-
-### 🎧 Fourier
-
-Audio enhancer web app for cleaner, better sound.
+Audio enhancer web app for cleaner, better sound — upload, process and listen, right in the browser.
 
 **Stack:** `Next.js` `TypeScript`
 
-🔗 [Live](https://fourier-1.vercel.app/) · [Code](https://github.com/Aiman03-del/Fourier)
+🔗 [Live site](https://fourier-1.vercel.app/) · [Code](https://github.com/Aiman03-del/Fourier)
 
 </td>
-</tr>
+<td width="50%" valign="top">
 
-<tr>
-<td width="50%">
+### 06 · 📄 Resumly — Resume Builder
 
-### 🧠 Brainiacs
-
-Team collaboration platform focused on communication, productivity and modern interaction design.
-
-**Stack:** `Next.js` `TypeScript` `Tailwind`
-
-🔗 [Live](https://brainiacs-next.vercel.app/) · [Code](https://github.com/Aiman03-del/Brainiacs-next)
-
-</td>
-
-<td width="50%">
-
-### 📄 Resumly
-
-A resume-building platform for creating structured professional profiles.
+A resume-building platform for creating structured, professional profiles with a clean editing experience.
 
 **Stack:** `Next.js` `TypeScript`
 
-🔗 [Live](https://myresumly.vercel.app/) · [Code](https://github.com/Aiman03-del/resumly)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### ✦ L'OR SOMBRE
-
-A luxury brand website with a cinematic, editorial feel.
-
-**Stack:** `Next.js` `TypeScript`
-
-🔗 [Live](https://l-or-sombre.vercel.app/) · [Code](https://github.com/Aiman03-del/L-OR-SOMBRE)
-
-</td>
-
-<td width="50%">
-
-### ◇ Glowify
-
-A modern e-commerce experience designed around visual storytelling and smooth interactions.
-
-**Stack:** `Next.js` `TypeScript`
-
-🔗 [Live](https://glowify-phi.vercel.app/) · [Code](https://github.com/Aiman03-del/Glowify)
+🔗 [Live site](https://myresumly.vercel.app/) · [Code](https://github.com/Aiman03-del/resumly)
 
 </td>
 </tr>
@@ -207,103 +130,47 @@ A modern e-commerce experience designed around visual storytelling and smooth in
 
 <div align="center">
 
-<a href="https://aiman-portfolio-v2-8fivxtr7e-aiman-uddins-projects.vercel.app/">
-
-**EXPLORE ALL PROJECTS →**
-
-</a>
+**[See all projects on my portfolio →](https://aiman-uddin.vercel.app/projects)**
 
 </div>
 
 ---
 
+## 📊 GitHub stats
+
 <div align="center">
 
-### `04 / THE NUMBERS`
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Aiman03-del&show_icons=true&hide_border=true&bg_color=050505&title_color=D4AF37&text_color=AAAAAA&icon_color=D4AF37&ring_color=D4AF37&include_all_commits=true" height="180"/>
-
-<img src="https://streak-stats.demolab.com/?user=Aiman03-del&hide_border=true&background=050505&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Aiman03-del&show_icons=true&hide_border=true&bg_color=0B1220&title_color=F96D00&text_color=C9D4E3&icon_color=F96D00&ring_color=F96D00&include_all_commits=true" height="180" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=Aiman03-del&hide_border=true&background=0B1220&ring=F96D00&fire=F96D00&currStreakLabel=F96D00&sideLabels=C9D4E3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A97A8" height="180" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aiman03-del&bg_color=050505&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aiman03-del&layout=compact&hide_border=true&bg_color=0B1220&title_color=F96D00&text_color=C9D4E3" height="170" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aiman03-del&bg_color=0B1220&color=F96D00&line=F96D00&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution activity graph" />
 
 </div>
 
 ---
 
-<div align="center">
-
-### `05 / THE PHILOSOPHY`
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&italic=true&size=22&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=750&lines=Good+design+is+felt+before+it+is+understood.;Less+noise.+More+intention.;Build+slowly.+Build+properly.;The+details+are+the+experience." />
-
-</div>
-
-<br/>
-
-```text
-                         ┌───────────────┐
-                         │     IDEA      │
-                         └───────┬───────┘
-                                 │
-                                 ▼
-                         ┌───────────────┐
-                         │    DESIGN     │
-                         └───────┬───────┘
-                                 │
-                                 ▼
-                         ┌───────────────┐
-                         │     CODE      │
-                         └───────┬───────┘
-                                 │
-                                 ▼
-                         ┌───────────────┐
-                         │   EXPERIENCE  │
-                         └───────────────┘
-```
-
----
+## 🤝 Let's build something
 
 <div align="center">
 
-### `06 / FIND ME`
+Need a fast, modern website for your business or idea? I build React / Next.js websites, landing pages and full web apps.
 
 <br/>
 
-<a href="https://aiman-portfolio-v2-8fivxtr7e-aiman-uddins-projects.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-D4AF37?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=D4AF37&color=D4AF37"/>
-</a>
-
-<a href="https://github.com/Aiman03-del">
-<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-
-<a href="https://x.com/au_siaam">
-<img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=FFFFFF"/>
-</a>
-
-<a href="https://www.fiverr.com/aimanuddin">
-<img src="https://img.shields.io/badge/FIVERR-111111?style=for-the-badge&logo=fiverr&logoColor=D4AF37"/>
-</a>
+<a href="https://aiman-uddin.vercel.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-F96D00?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.fiverr.com/aimanuddin"><img src="https://img.shields.io/badge/HIRE_ME_ON_FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+<a href="https://www.linkedin.com/in/aiman-uddin-721011204"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
-<sub>Previous portfolio: <a href="https://aiman-uddin.vercel.app/">aiman-uddin.vercel.app</a></sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:F96D00,55:12233F,100:0B1220&section=footer" width="100%" alt="Footer wave" />
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:D4AF37,100:050505&section=footer"/>
-
-<sub>Designed with intention. Built with curiosity.</sub>
-
-<br/><br/>
-
-<sub>© Aiman Uddin</sub>
+<sub>Designed with intention. Built with curiosity. — Aiman Uddin Siam, Chattogram 🇧🇩</sub>
 
 </div>
