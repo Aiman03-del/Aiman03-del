@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B1220,55:12233F,100:F96D00&text=AIMAN%20UDDIN%20SIAM&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=REACT%20%26%20NEXT.JS%20WEB%20DEVELOPER%20%C2%B7%20CHATTOGRAM%2C%20BANGLADESH&descSize=16&descColor=FFD9BE&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B1220,55:12233F,100:F96D00&text=AIMAN%20UDDIN%20SIAM&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=REACT%20AND%20NEXT.JS%20WEB%20DEVELOPER&descSize=16&descColor=FFD9BE&descAlignY=58" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2600&pause=900&color=F96D00&center=true&vCenter=true&width=760&lines=I+build+websites+people+actually+enjoy+using.;Music+streaming.+Job+boards.+Movie+discovery.;Fast%2C+clean%2C+responsive+%E2%80%94+on+every+device.;Turning+ideas+into+live+products." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=2600&pause=900&color=F96D00&center=true&vCenter=true&width=620&lines=I+build+websites+people+enjoy+using.;Music+streaming.+Job+boards.+Movies.;Fast%2C+clean%2C+responsive+design.;Turning+ideas+into+live+products." alt="Typing intro" />
 
 <br/>
 
