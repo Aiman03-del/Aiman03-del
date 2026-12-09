@@ -57,6 +57,8 @@ I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build c
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B1220,100:F96D00&text=WAVVY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Music%20Streaming%20Platform&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+
 ### 01 · 🎧 Wavvy — Music Streaming
 
 A complete music streaming website: AI song search, user accounts, playlists, synced lyrics, artist profiles, share links and a full admin panel. 120+ songs, fully responsive.
@@ -67,6 +69,8 @@ A complete music streaming website: AI song search, user accounts, playlists, sy
 
 </td>
 <td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:12233F,100:38BDF8&text=FRESHHIRE&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Fresher%20Job%20Board&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 02 · 💼 FreshHire — Job Board
 
@@ -81,6 +85,8 @@ Fresher-only job board: junior, intern and entry-level remote jobs from six boar
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A1033,100:F5C518&text=CINEORBIT&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Movie%20Discovery&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+
 ### 03 · 🎬 CineOrbit — Movie Discovery
 
 Legal movie, anime and drama discovery with live TMDB data — posters, trailers and official platform links. No piracy, just finding what to watch next.
@@ -91,6 +97,8 @@ Legal movie, anime and drama discovery with live TMDB data — posters, trailers
 
 </td>
 <td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B2018,100:1DBF73&text=FALCON%20WARRIORS&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=eFootball%20Tournaments&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 04 · 🦅 Falcon Warriors — eFootball
 
@@ -105,6 +113,8 @@ eFootball tournament platform with brackets, points tables, player profiles and 
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:20102B,100:B388FF&text=FOURIER&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Audio%20Enhancer&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+
 ### 05 · 🎚️ Fourier — Audio Enhancer
 
 Audio enhancer web app for cleaner, better sound — upload, process and listen, right in the browser.
@@ -115,6 +125,8 @@ Audio enhancer web app for cleaner, better sound — upload, process and listen,
 
 </td>
 <td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:2B1608,100:FF8A65&text=RESUMLY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Resume%20Builder&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 06 · 📄 Resumly — Resume Builder
 
@@ -133,6 +145,19 @@ A resume-building platform for creating structured, professional profiles with a
 **[See all projects on my portfolio →](https://aiman-uddin.vercel.app/projects)**
 
 </div>
+
+---
+
+## 🧩 What I build
+
+<table>
+<tr>
+<td align="center" width="25%">🌐<br/><b>Business Websites</b><br/><sub>Fast, clean, responsive</sub></td>
+<td align="center" width="25%">🛒<br/><b>Web Apps</b><br/><sub>Accounts, dashboards, admin</sub></td>
+<td align="center" width="25%">🎧<br/><b>Media Platforms</b><br/><sub>Streaming, search, playlists</sub></td>
+<td align="center" width="25%">🚀<br/><b>Landing Pages</b><br/><sub>Built to convert visitors</sub></td>
+</tr>
+</table>
 
 ---
 
