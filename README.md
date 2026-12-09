@@ -161,20 +161,24 @@ A resume-building platform for creating structured, professional profiles with a
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub at a glance
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aiman03-del&show_icons=true&hide_border=true&bg_color=0B1220&title_color=F96D00&text_color=C9D4E3&icon_color=F96D00&ring_color=F96D00&include_all_commits=true" height="180" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=Aiman03-del&hide_border=true&background=0B1220&ring=F96D00&fire=F96D00&currStreakLabel=F96D00&sideLabels=C9D4E3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A97A8" height="180" alt="GitHub streak" />
+<img src="https://img.shields.io/github/followers/Aiman03-del?label=Followers&style=for-the-badge&color=F96D00&labelColor=0B1220" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Aiman03-del?label=Total%20Stars&style=for-the-badge&color=F96D00&labelColor=0B1220" alt="Stars" />
+<img src="https://img.shields.io/badge/Public%20Repos-60-F96D00?style=for-the-badge&labelColor=0B1220" alt="Repos" />
+<img src="https://img.shields.io/badge/Contributions-439%20last%20year-F96D00?style=for-the-badge&labelColor=0B1220" alt="Contributions" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aiman03-del&layout=compact&hide_border=true&bg_color=0B1220&title_color=F96D00&text_color=C9D4E3" height="170" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aiman03-del&bg_color=0B1220&color=F96D00&line=F96D00&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution activity graph" />
+<table>
+<tr>
+<td align="center" width="33%"><b>🎧 Products shipped</b><br/><sub>Wavvy · FreshHire · CineOrbit<br/>Falcon Warriors · Fourier · Resumly</sub></td>
+<td align="center" width="33%"><b>⚡ Core stack</b><br/><sub>React · Next.js · TypeScript<br/>Tailwind CSS · GSAP</sub></td>
+<td align="center" width="33%"><b>🌍 Based in</b><br/><sub>Chattogram, Bangladesh<br/>Working worldwide, remote</sub></td>
+</tr>
+</table>
 
 </div>
 
