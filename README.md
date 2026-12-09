@@ -20,18 +20,18 @@
 
 ---
 
-## 👋 About me
+## <img src="https://api.iconify.design/lucide:user.svg?color=%23f96d00" width="22" height="22" alt="" /> About me
 
 I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build complete, live products with **React, Next.js and TypeScript** — not just pages, but full experiences with accounts, dashboards, search, and admin panels.
 
-- 🎓 Paid Web Developer Internship at a German-based company (Aug 2025 – Jan 2026)
-- 🚀 I ship real products: a music streaming platform, a fresher job board, a movie discovery site
-- 🎨 I care about design that feels hand-made — clean type, honest layout, smooth motion
-- 🌍 Available for freelance projects and remote roles, worldwide
+- <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23f96d00" width="16" height="16" alt="" /> Paid Web Developer Internship at a German-based company (Aug 2025 – Jan 2026)
+- <img src="https://api.iconify.design/lucide:rocket.svg?color=%23f96d00" width="16" height="16" alt="" /> I ship real products: a music streaming platform, a fresher job board, a movie discovery site
+- <img src="https://api.iconify.design/lucide:palette.svg?color=%23f96d00" width="16" height="16" alt="" /> I care about design that feels hand-made — clean type, honest layout, smooth motion
+- <img src="https://api.iconify.design/lucide:earth.svg?color=%23f96d00" width="16" height="16" alt="" /> Available for freelance projects and remote roles, worldwide
 
 ---
 
-## 🛠️ Tech stack
+## <img src="https://api.iconify.design/lucide:terminal.svg?color=%23f96d00" width="22" height="22" alt="" /> Tech stack
 
 <div align="center">
 
@@ -51,7 +51,7 @@ I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build c
 
 ---
 
-## ⭐ Featured projects
+## <img src="https://api.iconify.design/lucide:star.svg?color=%23f96d00" width="22" height="22" alt="" /> Featured projects
 
 <table>
 <tr>
@@ -59,26 +59,26 @@ I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build c
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:0B1220,100:F96D00&text=WAVVY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Music%20Streaming%20Platform&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 01 · 🎧 Wavvy — Music Streaming
+### 01 · <img src="https://api.iconify.design/lucide:music.svg?color=%23f96d00" width="20" height="20" alt="" /> Wavvy — Music Streaming
 
 A complete music streaming website: AI song search, user accounts, playlists, synced lyrics, artist profiles, share links and a full admin panel. 120+ songs, fully responsive.
 
 **Stack:** `Next.js` `React` `Tailwind CSS`
 
-🔗 [Live site](https://wavvyplay.vercel.app/) · [Code](https://github.com/Aiman03-del/wavvy)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://wavvyplay.vercel.app/) · [Code](https://github.com/Aiman03-del/wavvy)
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:12233F,100:38BDF8&text=FRESHHIRE&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Fresher%20Job%20Board&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 02 · 💼 FreshHire — Job Board
+### 02 · <img src="https://api.iconify.design/lucide:briefcase.svg?color=%23f96d00" width="20" height="20" alt="" /> FreshHire — Job Board
 
 Fresher-only job board: junior, intern and entry-level remote jobs from six boards, refreshed every 5 minutes. Filters, saved jobs, email alerts, employer posting and Easy Apply.
 
 **Stack:** `Next.js` `TypeScript` `Supabase`
 
-🔗 [Live site](https://freshhirehub.vercel.app/) · [Code](https://github.com/Aiman03-del/freshhire)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://freshhirehub.vercel.app/) · [Code](https://github.com/Aiman03-del/freshhire)
 
 </td>
 </tr>
@@ -87,26 +87,26 @@ Fresher-only job board: junior, intern and entry-level remote jobs from six boar
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:1A1033,100:F5C518&text=CINEORBIT&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Movie%20Discovery&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 03 · 🎬 CineOrbit — Movie Discovery
+### 03 · <img src="https://api.iconify.design/lucide:film.svg?color=%23f96d00" width="20" height="20" alt="" /> CineOrbit — Movie Discovery
 
 Legal movie, anime and drama discovery with live TMDB data — posters, trailers and official platform links. No piracy, just finding what to watch next.
 
 **Stack:** `Next.js` `TypeScript` `TMDB API`
 
-🔗 [Live site](https://cineorbit1.vercel.app/) · [Code](https://github.com/Aiman03-del/cineorbit)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://cineorbit1.vercel.app/) · [Code](https://github.com/Aiman03-del/cineorbit)
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:0B2018,100:1DBF73&text=FALCON%20WARRIORS&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=eFootball%20Tournaments&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 04 · 🦅 Falcon Warriors — eFootball
+### 04 · <img src="https://api.iconify.design/lucide:trophy.svg?color=%23f96d00" width="20" height="20" alt="" /> Falcon Warriors — eFootball
 
 eFootball tournament platform with brackets, points tables, player profiles and match management for a gaming community.
 
 **Stack:** `Next.js` `TypeScript` `Supabase`
 
-🔗 [Live site](https://falcon-warriors.vercel.app/) · [Code](https://github.com/Aiman03-del/FALCON-WARRIORS)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://falcon-warriors.vercel.app/) · [Code](https://github.com/Aiman03-del/FALCON-WARRIORS)
 
 </td>
 </tr>
@@ -115,26 +115,26 @@ eFootball tournament platform with brackets, points tables, player profiles and 
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:20102B,100:B388FF&text=FOURIER&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Audio%20Enhancer&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 05 · 🎚️ Fourier — Audio Enhancer
+### 05 · <img src="https://api.iconify.design/lucide:sliders-horizontal.svg?color=%23f96d00" width="20" height="20" alt="" /> Fourier — Audio Enhancer
 
 Audio enhancer web app for cleaner, better sound — upload, process and listen, right in the browser.
 
 **Stack:** `Next.js` `TypeScript`
 
-🔗 [Live site](https://fourier-1.vercel.app/) · [Code](https://github.com/Aiman03-del/Fourier)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://fourier-1.vercel.app/) · [Code](https://github.com/Aiman03-del/Fourier)
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:2B1608,100:FF8A65&text=RESUMLY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Resume%20Builder&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
-### 06 · 📄 Resumly — Resume Builder
+### 06 · <img src="https://api.iconify.design/lucide:file-text.svg?color=%23f96d00" width="20" height="20" alt="" /> Resumly — Resume Builder
 
 A resume-building platform for creating structured, professional profiles with a clean editing experience.
 
 **Stack:** `Next.js` `TypeScript`
 
-🔗 [Live site](https://myresumly.vercel.app/) · [Code](https://github.com/Aiman03-del/resumly)
+<img src="https://api.iconify.design/lucide:link.svg?color=%23f96d00" width="16" height="16" alt="" /> [Live site](https://myresumly.vercel.app/) · [Code](https://github.com/Aiman03-del/resumly)
 
 </td>
 </tr>
@@ -148,20 +148,20 @@ A resume-building platform for creating structured, professional profiles with a
 
 ---
 
-## 🧩 What I build
+## <img src="https://api.iconify.design/lucide:layout-dashboard.svg?color=%23f96d00" width="22" height="22" alt="" /> What I build
 
 <table>
 <tr>
-<td align="center" width="25%">🌐<br/><b>Business Websites</b><br/><sub>Fast, clean, responsive</sub></td>
-<td align="center" width="25%">🛒<br/><b>Web Apps</b><br/><sub>Accounts, dashboards, admin</sub></td>
-<td align="center" width="25%">🎧<br/><b>Media Platforms</b><br/><sub>Streaming, search, playlists</sub></td>
-<td align="center" width="25%">🚀<br/><b>Landing Pages</b><br/><sub>Built to convert visitors</sub></td>
+<td align="center" width="25%"><img src="https://api.iconify.design/lucide:globe.svg?color=%23f96d00" width="28" height="28" alt="" /><br/><b>Business Websites</b><br/><sub>Fast, clean, responsive</sub></td>
+<td align="center" width="25%"><img src="https://api.iconify.design/lucide:layout-dashboard.svg?color=%23f96d00" width="28" height="28" alt="" /><br/><b>Web Apps</b><br/><sub>Accounts, dashboards, admin</sub></td>
+<td align="center" width="25%"><img src="https://api.iconify.design/lucide:headphones.svg?color=%23f96d00" width="28" height="28" alt="" /><br/><b>Media Platforms</b><br/><sub>Streaming, search, playlists</sub></td>
+<td align="center" width="25%"><img src="https://api.iconify.design/lucide:rocket.svg?color=%23f96d00" width="28" height="28" alt="" /><br/><b>Landing Pages</b><br/><sub>Built to convert visitors</sub></td>
 </tr>
 </table>
 
 ---
 
-## 📊 GitHub at a glance
+## <img src="https://api.iconify.design/lucide:zap.svg?color=%23f96d00" width="22" height="22" alt="" /> GitHub at a glance
 
 <div align="center">
 
@@ -174,9 +174,9 @@ A resume-building platform for creating structured, professional profiles with a
 
 <table>
 <tr>
-<td align="center" width="33%"><b>🎧 Products shipped</b><br/><sub>Wavvy · FreshHire · CineOrbit<br/>Falcon Warriors · Fourier · Resumly</sub></td>
-<td align="center" width="33%"><b>⚡ Core stack</b><br/><sub>React · Next.js · TypeScript<br/>Tailwind CSS · GSAP</sub></td>
-<td align="center" width="33%"><b>🌍 Based in</b><br/><sub>Chattogram, Bangladesh<br/>Working worldwide, remote</sub></td>
+<td align="center" width="33%"><b><img src="https://api.iconify.design/lucide:package.svg?color=%23f96d00" width="16" height="16" alt="" /> Products shipped</b><br/><sub>Wavvy · FreshHire · CineOrbit<br/>Falcon Warriors · Fourier · Resumly</sub></td>
+<td align="center" width="33%"><b><img src="https://api.iconify.design/lucide:zap.svg?color=%23f96d00" width="16" height="16" alt="" /> Core stack</b><br/><sub>React · Next.js · TypeScript<br/>Tailwind CSS · GSAP</sub></td>
+<td align="center" width="33%"><b><img src="https://api.iconify.design/lucide:map-pin.svg?color=%23f96d00" width="16" height="16" alt="" /> Based in</b><br/><sub>Chattogram, Bangladesh<br/>Working worldwide, remote</sub></td>
 </tr>
 </table>
 
@@ -184,7 +184,7 @@ A resume-building platform for creating structured, professional profiles with a
 
 ---
 
-## 🤝 Let's build something
+## <img src="https://api.iconify.design/lucide:rocket.svg?color=%23f96d00" width="22" height="22" alt="" /> Let's build something
 
 <div align="center">
 
@@ -200,6 +200,6 @@ Need a fast, modern website for your business or idea? I build React / Next.js w
 
 <img src="https://capsule-render.vercel.app/api?animation=none&type=waving&height=130&color=0:F96D00,55:12233F,100:0B1220&section=footer" width="100%" alt="Footer wave" />
 
-<sub>Designed with intention. Built with curiosity. — Aiman Uddin Siam, Chattogram 🇧🇩</sub>
+<sub>Designed with intention. Built with curiosity. — Aiman Uddin Siam, Chattogram</sub>
 
 </div>
