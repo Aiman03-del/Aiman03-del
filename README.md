@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B1220,55:12233F,100:F96D00&text=AIMAN%20UDDIN%20SIAM&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=REACT%20AND%20NEXT.JS%20WEB%20DEVELOPER&descSize=16&descColor=FFD9BE&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=waving&height=300&color=0:0B1220,55:12233F,100:F96D00&text=AIMAN%20UDDIN%20SIAM&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=REACT%20AND%20NEXT.JS%20WEB%20DEVELOPER&descSize=16&descColor=FFD9BE&descAlignY=58" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=2600&pause=900&color=F96D00&center=true&vCenter=true&width=620&lines=I+build+websites+people+enjoy+using.;Music+streaming.+Job+boards.+Movies.;Fast%2C+clean%2C+responsive+design.;Turning+ideas+into+live+products." alt="Typing intro" />
 
@@ -57,7 +57,7 @@ I'm **Aiman Uddin Siam**, a web developer from Chattogram, Bangladesh. I build c
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B1220,100:F96D00&text=WAVVY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Music%20Streaming%20Platform&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:0B1220,100:F96D00&text=WAVVY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Music%20Streaming%20Platform&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 01 · 🎧 Wavvy — Music Streaming
 
@@ -70,7 +70,7 @@ A complete music streaming website: AI song search, user accounts, playlists, sy
 </td>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:12233F,100:38BDF8&text=FRESHHIRE&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Fresher%20Job%20Board&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:12233F,100:38BDF8&text=FRESHHIRE&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Fresher%20Job%20Board&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 02 · 💼 FreshHire — Job Board
 
@@ -85,7 +85,7 @@ Fresher-only job board: junior, intern and entry-level remote jobs from six boar
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A1033,100:F5C518&text=CINEORBIT&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Movie%20Discovery&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:1A1033,100:F5C518&text=CINEORBIT&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Movie%20Discovery&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 03 · 🎬 CineOrbit — Movie Discovery
 
@@ -98,7 +98,7 @@ Legal movie, anime and drama discovery with live TMDB data — posters, trailers
 </td>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B2018,100:1DBF73&text=FALCON%20WARRIORS&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=eFootball%20Tournaments&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:0B2018,100:1DBF73&text=FALCON%20WARRIORS&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=eFootball%20Tournaments&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 04 · 🦅 Falcon Warriors — eFootball
 
@@ -113,7 +113,7 @@ eFootball tournament platform with brackets, points tables, player profiles and 
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:20102B,100:B388FF&text=FOURIER&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Audio%20Enhancer&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:20102B,100:B388FF&text=FOURIER&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Audio%20Enhancer&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 05 · 🎚️ Fourier — Audio Enhancer
 
@@ -126,7 +126,7 @@ Audio enhancer web app for cleaner, better sound — upload, process and listen,
 </td>
 <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:2B1608,100:FF8A65&text=RESUMLY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Resume%20Builder&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=rect&height=90&color=0:2B1608,100:FF8A65&text=RESUMLY&fontSize=30&fontColor=FFFFFF&fontAlignY=42&desc=Resume%20Builder&descSize=13&descColor=FFFFFF&descAlignY=68" width="100%" />
 
 ### 06 · 📄 Resumly — Resume Builder
 
@@ -198,7 +198,7 @@ Need a fast, modern website for your business or idea? I build React / Next.js w
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:F96D00,55:12233F,100:0B1220&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?animation=none&type=waving&height=130&color=0:F96D00,55:12233F,100:0B1220&section=footer" width="100%" alt="Footer wave" />
 
 <sub>Designed with intention. Built with curiosity. — Aiman Uddin Siam, Chattogram 🇧🇩</sub>
 
